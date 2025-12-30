@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LifeShift AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>LifeShift AI</h1>
+  <p>Migration Readiness Simulator</p>
+</header>
+
+<section class="form-section">
+  <h2>Enter Your Details</h2>
+
+  <input type="number" id="age" placeholder="Age (18–100)">
+
+  <select id="purpose" onchange="toggleSkill()">
+    <option value="">Select Purpose</option>
+    <option value="studies">Studies</option>
+    <option value="work">Work</option>
+    <option value="others">Others</option>
+  </select>
+
+  <select id="skill" style="display:none;">
+    <option value="">Select Skill</option>
+    <option value="tech">Technology</option>
+    <option value="health">Healthcare</option>
+    <option value="trade">Skilled Trade</option>
+  </select>
+
+  <select id="country">
+    <option value="">Target Country</option>
+    <option value="germany">Germany</option>
+    <option value="canada">Canada</option>
+    <option value="uk">United Kingdom</option>
+  </select>
+
+  <button onclick="simulate()">Simulate My Future</button>
+</section>
+
+<section class="result-section" id="result" style="display:none;">
+  <h2>🧠 LifeShift AI – Readiness Analysis</h2>
+  <div class="card" id="job"></div>
+  <div class="card" id="cost"></div>
+  <div class="card" id="culture"></div>
+  <div class="card" id="language"></div>
+</section>
+
+<section class="result-section" id="lifeshift" style="display:none;">
+  <h2>📅 12-Month Life Simulation</h2>
+  <ol id="lifeTimeline"></ol>
+</section>
+
+<section class="result-section" id="documents" style="display:none;">
+  <h2>📄 Required Documents</h2>
+  <ul id="docList"></ul>
+</section>
+
+<section class="result-section" id="docInfo" style="display:none;">
+  <h2 id="docTitle">📄 Document Details</h2>
+
+  <h3>📑 Documents Required</h3>
+  <ul id="docRequired"></ul>
+
+  <h3>⚠️ Limitations & Eligibility</h3>
+  <ul id="docLimitations"></ul>
+
+  <h3>⭐ Importance</h3>
+  <ul id="docImportance"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

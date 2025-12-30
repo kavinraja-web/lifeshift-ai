@@ -1,0 +1,138 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    270deg,
+    #130303,
+    #565554,
+    #646263,
+    #a1c4fd,
+    #88979f
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+header {
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-radius: 10px;
+
+  border-width: 1px;
+border-style: solid;
+border-color: #fafafa;
+
+
+  /* Diagonal gradient like the image */
+  background: linear-gradient(
+    135deg,
+    #2b2e36 0%,
+    #2b2e36 50%,
+    #b55332 50%,
+    #b55332 100%
+  );
+}
+
+
+.form-section, .result-section {
+  background: white;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+.form-section,
+.result-section {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+}
+
+.form-section {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 14px;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+input, select {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 10px;
+  border-color: black;
+  border-width: 10px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.card {
+  background: #e5e7eb;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+#docList li {
+  transition: all 0.25s ease;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+#docList li:hover {
+  background-color: #e0e7ff;
+  transform: translateX(6px);
+}
+
+.doc-active {
+  background: linear-gradient(135deg, #c7d2fe, #e0e7ff);
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(79,70,229,0.3);
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
